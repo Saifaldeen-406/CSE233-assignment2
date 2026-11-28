@@ -1,0 +1,15 @@
+ex1: we create a process and trace its ID
+
+ex2: we start a sleep process  and list all the processes running in the background
+
+ex3: we find the process ID and stop it using kill and verify that it stopped
+
+ex4: we pause and continue the sleep process 
+
+ex5: we link 2 files by using the linker and we compile them 
+
+ex6:we write a program and list all the libraries it uses 
+
+linker: the linker links 2 programs together 
+
+loader: lists all the libraries a program uses
